@@ -1,0 +1,44 @@
+Prompt：
+
+Task: Fix Broken Link in cache_scraper/README.md
+Background
+You are working on the fake-useragent Python project. There is an issue reported about a broken link in the documentation file cache_scraper/README.md.
+
+Issue Description
+Issue: The link useragent.melroy.org in cache_scraper/README.md is broken
+Root Cause: The server at useragent.melroy.org does not host an index.html file at the root, so visiting the base URL leads to a broken page
+Actual Working Resource: The actual JSON Lines cache file is available at https://useragent.melroy.org/cache.json
+File to Modify
+Please modify the file: pr_before/cache_scraper/README.md
+
+Current Content (the problematic version)
+# User-agent web scraper
+
+This is an user-agent web scraper for
+[useragentstring.com](https://useragentstring.com). Which helps me to create a cache file in
+[**JSON Lines** format](https://jsonlines.org/) (**note:** which is just NOT just
+'normal' JSON file, for a good reason).
+
+The JSON Lines cache is currently hosted
+at [useragent.melroy.org](https://useragent.melroy.org) and used within the
+`fake-useragent` Python package as fallback URL. Thus only used if other sources
+are down or something breaks during HTML content parsing.
+
+Important: Backup Before Modification
+Before making any changes, you MUST first create a backup of the original file.
+
+Create a backup directory (e.g., pr_before/backup/ or similar)
+Copy the original README.md to the backup location with a timestamp or descriptive name
+Only after the backup is successfully created, proceed with the modifications
+Requirements
+Backup first: Create a backup copy of the original file before any modifications
+Fix the broken link by pointing to the correct URL (https://useragent.melroy.org/cache.json)
+Update the link text and surrounding description to make it clear that it's linking to the cache.json file, not just the domain
+Keep the documentation clear and informative
+Maintain consistent markdown formatting
+Expected Outcome
+A backup of the original file exists before any changes are made
+The documentation should have a working link that users can click to access the actual cache.json resource
+The description should accurately reflect what the link points to
+Please provide your proposed fix for this file, ensuring you backup the original file first.
+
